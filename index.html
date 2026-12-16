@@ -10,10 +10,38 @@
 <style>
 :root{--dark:#07180f;--deep:#0c2d1b;--green:#0b6b3b;--mint:#baf36b;--gold:#ffd45c;--cream:#f6f9f3;--text:#17231b;--muted:#68766d;--white:#fff}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1180px,92%);margin:auto}
-header{position:sticky;top:0;z-index:50;background:#07180ff2;backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid #ffffff18}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:24px;font-weight:900;letter-spacing:-.7px}.logo span{color:var(--mint)}.links{display:flex;gap:25px;font-size:14px;font-weight:800}.links a:hover{color:var(--gold)}
-.hero{color:#fff;background:radial-gradient(circle at 82% 18%,#28784a 0,#0c321e 34%,#07180f 72%);padding:82px 0 78px}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:50px;align-items:center}.tag{display:inline-block;border:1px solid #ffffff2b;border-radius:999px;padding:7px 13px;background:#ffffff09;color:#dff4e5;font-size:13px;font-weight:700}.hero h1{font-size:clamp(43px,6vw,75px);line-height:.99;letter-spacing:-3.5px;margin:18px 0}.hero p{font-size:19px;color:#d6e5dc;max-width:650px}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:12px;font-weight:900}.btn-main{background:var(--mint);color:#082015}.btn-outline{border:1px solid #ffffff38;color:#fff;background:#ffffff08}.hero-photo{border:1px solid #ffffff22;border-radius:26px;overflow:hidden;box-shadow:0 30px 90px #0008}.hero-photo img{width:100%;height:490px;object-fit:cover;display:block}
+header{position:sticky;top:0;z-index:50;background:#07180ff2;backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid #ffffff18}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:24px;font-weight:900;letter-spacing:-.7px}.logo span{color:var(--mint)}.links{display:flex;gap:22px;font-size:14px;font-weight:800}.links a:hover{color:var(--gold)}
+.hero{color:#fff;background:radial-gradient(circle at 82% 18%,#28784a 0,#0c321e 34%,#07180f 72%);padding:82px 0 78px}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:50px;align-items:center}.tag{display:inline-block;border:1px solid #ffffff2b;border-radius:999px;padding:7px 13px;background:#ffffff09;color:#dff4e5;font-size:13px;font-weight:700}.hero h1{font-size:clamp(43px,6vw,75px);line-height:.99;letter-spacing:-3.5px;margin:18px 0}.hero p{font-size:19px;color:#d6e5dc;max-width:650px}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:12px;font-weight:900;cursor:pointer;border:0}.btn-main{background:var(--mint);color:#082015}.btn-outline{border:1px solid #ffffff38;color:#fff;background:#ffffff08}.hero-photo{border:1px solid #ffffff22;border-radius:26px;overflow:hidden;box-shadow:0 30px 90px #0008}.hero-photo img{width:100%;height:490px;object-fit:cover;display:block}
 section{padding:78px 0}.heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:30px}.heading h2{font-size:clamp(32px,4vw,48px);line-height:1.03;letter-spacing:-1.6px;margin:0}.heading p{max-width:590px;color:var(--muted);margin:0}
 .trust{background:var(--cream)}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.trust-card{background:#fff;border:1px solid #e1e9e2;border-radius:18px;padding:22px}.trust-card b{font-size:25px;color:var(--green);display:block}.trust-card span{font-size:14px}
+
+/* Solar Calculator Styling */
+.calc-section{background:var(--cream);border-top:1px solid #e2e9e3;border-bottom:1px solid #e2e9e3}
+.calc-box{background:#fff;border:1px solid #dce6de;border-radius:24px;padding:30px;box-shadow:0 18px 45px #07180f0d}
+.calc-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.calc-tab{padding:10px 18px;border-radius:12px;border:1px solid #d5e0d7;background:var(--cream);font-weight:800;font-size:14px;cursor:pointer;color:var(--text)}
+.calc-tab.active{background:var(--dark);color:var(--mint);border-color:var(--dark)}
+.kw-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.kw-pill{padding:7px 14px;border-radius:999px;border:1px solid #d5e0d7;background:#fff;font-weight:800;font-size:13px;cursor:pointer;color:var(--text);transition:.2s}
+.kw-pill:hover,.kw-pill.active{background:var(--mint);border-color:var(--green);color:#07180f}
+.calc-inputs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:24px}
+.input-card{background:var(--cream);border:1px solid #e1e9e2;border-radius:16px;padding:18px}
+.input-card label{display:flex;justify-content:space-between;font-weight:800;font-size:14px;margin-bottom:10px}
+.input-card input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
+.input-card input[type=number]{width:100%;margin-top:10px;padding:10px 12px;border:1px solid #cbd7cd;border-radius:10px;font-size:16px;font-weight:800}
+.calc-results{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:18px}
+.res-card{border-radius:16px;padding:20px;border:1px solid #e1e9e2;background:#fff}
+.res-card small{display:block;color:var(--muted);font-size:13px;font-weight:700}
+.res-card b{display:block;font-size:26px;margin-top:5px;letter-spacing:-.5px}
+.res-card.sub{background:#eefbf2;border-color:#bfe8cb}
+.res-card.sub b{color:var(--green)}
+.res-card.net{background:var(--dark);color:#fff;border-color:var(--dark)}
+.res-card.net small{color:#b9c9bf}
+.res-card.net b{color:var(--mint)}
+.calc-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;background:var(--deep);color:#fff;padding:16px 20px;border-radius:14px;font-size:14px;margin-bottom:20px}
+.calc-meta span{color:#b7c9be;display:block;font-size:12px}
+.calc-meta strong{color:var(--gold);font-size:16px}
+
 .services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.service{background:var(--cream);border:1px solid #e2e9e3;border-radius:20px;padding:25px}.service .ico{font-size:29px}.service h3{margin:12px 0 6px}.service p{color:var(--muted);font-size:14px;margin:0}
 .gallery{background:var(--dark);color:#fff}.gallery .heading p{color:#b9c9bf}.gallery-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.photo{position:relative;overflow:hidden;border-radius:20px;min-height:250px;background:#14271c}.photo img{width:100%;height:100%;display:block;object-fit:cover;transition:.35s}.photo:hover img{transform:scale(1.04)}.photo .label{position:absolute;left:12px;bottom:12px;background:#000a;border:1px solid #fff2;padding:7px 10px;border-radius:9px;font-size:12px;font-weight:800}.p1{grid-column:span 7;min-height:420px}.p2{grid-column:span 5;min-height:420px}.p3{grid-column:span 5}.p4{grid-column:span 7}.p5{grid-column:span 12;min-height:260px}
 .subsidy{background:linear-gradient(135deg,#f5fbf1,#fffaf0)}.subsidy-box{display:grid;grid-template-columns:1.1fr .9fr;gap:25px;align-items:stretch}.sub-main{background:var(--dark);color:#fff;border-radius:25px;padding:35px}.sub-main h3{font-size:30px;margin:0 0 10px}.sub-main p{color:#c7d7ce}.big{font-size:55px;line-height:1;font-weight:950;color:var(--mint);margin:20px 0 8px}.sub-side{display:grid;gap:15px}.mini{background:#fff;border:1px solid #e2e9e3;border-radius:18px;padding:22px}.mini b{font-size:22px;color:var(--green)}.mini span{display:block;color:var(--muted);font-size:13px}
@@ -21,14 +49,28 @@ section{padding:78px 0}.heading{display:flex;align-items:end;justify-content:spa
 .poster{margin-top:25px;border-radius:22px;overflow:hidden;border:1px solid #e4ebe5}.poster img{display:block;width:100%;max-height:520px;object-fit:contain;background:#fff}
 .contact{background:linear-gradient(135deg,#0d6c3c,#07180f);color:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact h2{font-size:48px;line-height:1.03;margin:0 0 15px}.contact p{color:#d4e4db}.contact-card{border:1px solid #ffffff1d;background:#ffffff09;border-radius:22px;padding:28px}.row{padding:14px 0;border-bottom:1px solid #ffffff18}.row:last-child{border:0}.row small{display:block;color:#a9c1b2}.row a{font-weight:900}
 footer{background:#041009;color:#9eafa5;text-align:center;padding:24px;font-size:13px}
-@media(max-width:900px){.hero-grid,.subsidy-box,.contact-grid{grid-template-columns:1fr}.trust-grid,.services{grid-template-columns:repeat(2,1fr)}.links{display:none}.hero-photo img{height:360px}}
-@media(max-width:600px){section{padding:55px 0}.hero{padding:62px 0}.hero h1{letter-spacing:-2.2px}.hero-photo img{height:290px}.trust-grid,.services{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr}.photo,.p1,.p2,.p3,.p4,.p5{grid-column:span 1;min-height:280px}.heading{display:block}.heading p{margin-top:10px}.contact h2{font-size:38px}.big{font-size:45px}}
+
+/* Floating Solar Chat Widget */
+.chat-fab{position:fixed;right:20px;bottom:20px;z-index:99;background:var(--green);color:#fff;border:2px solid var(--mint);padding:13px 18px;border-radius:999px;font-weight:900;font-size:14px;cursor:pointer;box-shadow:0 12px 30px #0005;display:flex;align-items:center;gap:8px}
+.chat-box{position:fixed;right:20px;bottom:80px;z-index:99;width:min(350px,90vw);background:#fff;border:1px solid #d5e0d7;border-radius:20px;box-shadow:0 20px 50px #0004;overflow:hidden;display:none;flex-direction:column}
+.chat-head{background:var(--dark);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;font-weight:800}
+.chat-body{padding:14px;height:260px;overflow-y:auto;background:var(--cream);display:flex;flex-direction:column;gap:10px;font-size:13px}
+.msg-bot{background:#fff;border:1px solid #e1e9e2;padding:10px 12px;border-radius:14px 14px 14px 4px;max-width:85%}
+.msg-user{background:var(--green);color:#fff;padding:10px 12px;border-radius:14px 14px 4px 14px;align-self:flex-end;max-width:85%}
+.chat-quick{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px;background:#fff;border-top:1px solid #e6ede7}
+.chat-quick button{font-size:11px;font-weight:700;padding:5px 9px;border-radius:999px;border:1px solid #cbd7cd;background:var(--cream);cursor:pointer}
+.chat-foot{display:flex;border-top:1px solid #e1e9e2;background:#fff}
+.chat-foot input{flex:1;border:0;padding:11px 12px;font-size:13px;outline:none}
+.chat-foot button{background:var(--dark);color:var(--mint);border:0;padding:0 16px;font-weight:800;cursor:pointer}
+
+@media(max-width:900px){.hero-grid,.subsidy-box,.contact-grid,.calc-inputs{grid-template-columns:1fr}.trust-grid,.services,.calc-meta{grid-template-columns:repeat(2,1fr)}.calc-results{grid-template-columns:1fr}.links{display:none}.hero-photo img{height:360px}}
+@media(max-width:600px){section{padding:55px 0}.hero{padding:62px 0}.hero h1{letter-spacing:-2.2px}.hero-photo img{height:290px}.trust-grid,.services,.calc-meta{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr}.photo,.p1,.p2,.p3,.p4,.p5{grid-column:span 1;min-height:280px}.heading{display:block}.heading p{margin-top:10px}.contact h2{font-size:38px}.big{font-size:45px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="#">☀ Swastik <span>Solar</span></a>
-<nav class="links"><a href="#services">Services</a><a href="#work">Our Work</a><a href="#subsidy">Subsidy</a><a href="#brands">Brands</a><a href="#contact">Contact</a></nav>
+<nav class="links"><a href="#calculator">Calculator</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#subsidy">Subsidy</a><a href="#brands">Brands</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <section class="hero"><div class="wrap hero-grid">
@@ -37,7 +79,8 @@ footer{background:#041009;color:#9eafa5;text-align:center;padding:24px;font-size
 <h1>Apni chhat ko power plant banaiye.</h1>
 <p><b>Swastik Solar</b> — Gopalganj, Sagar में घर और business के लिए rooftop solar installation, service और project guidance.</p>
 <div class="buttons">
-<a class="btn btn-main" href="tel:+917470912798">📞 7470912798</a>
+<a class="btn btn-main" href="#calculator">🧮 Solar Cost Calculator</a>
+<a class="btn btn-outline" href="tel:+917470912798">📞 7470912798</a>
 <a class="btn btn-outline" href="https://wa.me/917470912798?text=Hello%20I%20am%20interested%20in%20your%20company%20Swastik%20Solar">💬 WhatsApp</a>
 </div>
 </div>
@@ -49,6 +92,71 @@ footer{background:#041009;color:#9eafa5;text-align:center;padding:24px;font-size
 <div class="trust-card"><b>Commercial</b><span>दुकान और business installations</span></div>
 <div class="trust-card"><b>Installation</b><span>Panel, structure & inverter setup</span></div>
 <div class="trust-card"><b>Sagar</b><span>Local service & enquiry support</span></div>
+</div></section>
+
+<!-- SOLAR CALCULATOR SECTION -->
+<section id="calculator" class="calc-section"><div class="wrap">
+<div class="heading">
+  <h2>Solar Cost & Subsidy Calculator.</h2>
+  <p>अपना मासिक बिजली बिल डालें या सीधे 1 kW से 50 kW तक सोलर क्षमता चुनकर लागत और PM-Surya Ghar सब्सिडी (अधिकतम ₹78,000) देखें।</p>
+</div>
+
+<div class="calc-box">
+  <div class="calc-tabs">
+    <button type="button" id="tabOnGrid" class="calc-tab active" onclick="setMode('ongrid')">On-Grid System (Subsidy पात्र)</button>
+    <button type="button" id="tabHybrid" class="calc-tab" onclick="setMode('hybrid')">Hybrid System (Battery Backup सहित)</button>
+  </div>
+
+  <div class="kw-pills" id="kwPills">
+    <button type="button" class="kw-pill" onclick="selectKw(1)">1 kW</button>
+    <button type="button" class="kw-pill" onclick="selectKw(2)">2 kW</button>
+    <button type="button" class="kw-pill active" onclick="selectKw(3)">3 kW</button>
+    <button type="button" class="kw-pill" onclick="selectKw(5)">5 kW</button>
+    <button type="button" class="kw-pill" onclick="selectKw(10)">10 kW</button>
+    <button type="button" class="kw-pill" onclick="selectKw(25)">25 kW</button>
+    <button type="button" class="kw-pill" onclick="selectKw(50)">50 kW</button>
+  </div>
+
+  <div class="calc-inputs">
+    <div class="input-card">
+      <label><span>सोलर क्षमता (1 - 50 kW)</span><span id="lblKw" style="color:var(--green)">3 kW</span></label>
+      <input type="range" id="rngKw" min="1" max="50" value="3" oninput="fromKw(this.value)">
+      <input type="number" id="inpKw" min="1" max="50" value="3" oninput="fromKw(this.value)">
+    </div>
+    <div class="input-card">
+      <label><span>महीने का बिजली बिल (₹)</span><span style="color:var(--muted);font-weight:600">Auto Suggest kW</span></label>
+      <input type="number" id="inpBill" min="500" max="200000" step="100" value="3000" oninput="fromBill(this.value)">
+      <small style="display:block;color:var(--muted);margin-top:8px">उदाहरण: ₹3,000 बिल पर 3 kW सिस्टम सबसे उपयुक्त है।</small>
+    </div>
+  </div>
+
+  <div class="calc-results">
+    <div class="res-card">
+      <small>कुल सिस्टम लागत (Estimated Cost)</small>
+      <b id="outGross">₹2,00,000</b>
+    </div>
+    <div class="res-card sub">
+      <small>PM-Surya Ghar सब्सिडी (Max ₹78,000)</small>
+      <b id="outSub">- ₹78,000</b>
+    </div>
+    <div class="res-card net">
+      <small>सब्सिडी के बाद अनुमानित शुद्ध लागत</small>
+      <b id="outNet">₹1,22,000</b>
+    </div>
+  </div>
+
+  <div class="calc-meta">
+    <div><span>मासिक बिजली उत्पादन</span><strong id="outUnits">~360 यूनिट</strong></div>
+    <div><span>अनुमानित सालाना बचत</span><strong id="outSave">₹34,560 / वर्ष</strong></div>
+    <div><span>लागत वापसी (Payback)</span><strong id="outPayback">~3.5 साल</strong></div>
+    <div><span>छत की आवश्यक जगह</span><strong id="outArea">~300 वर्ग फ़ुट</strong></div>
+  </div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+    <small style="color:var(--muted)">*3 kW से 50 kW तक केंद्र सरकार की अधिकतम सब्सिडी सीमा ₹78,000 (केवल आवासीय On-Grid पर) लागू है।</small>
+    <a id="calcWaBtn" class="btn btn-main" target="_blank" href="#">💬 WhatsApp पर इस साइज का Quote लें</a>
+  </div>
+</div>
 </div></section>
 
 <section id="services"><div class="wrap">
@@ -120,5 +228,156 @@ footer{background:#041009;color:#9eafa5;text-align:center;padding:24px;font-size
 </div></section>
 
 <footer>© 2026 Swastik Solar • Solar Installation in Sagar • Residential & Commercial Solar Solutions</footer>
+
+<!-- Floating Solar Assistant Chat -->
+<button type="button" class="chat-fab" onclick="toggleChat()">💬 Solar Help & Chat</button>
+<div class="chat-box" id="chatBox">
+  <div class="chat-head">
+    <span>☀️ Swastik Solar Assistant</span>
+    <span style="cursor:pointer;font-size:18px" onclick="toggleChat()">✕</span>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <div class="msg-bot">नमस्ते! Swastik Solar (Sagar) में आपका स्वागत है। अपना <b>महीने का बिजली बिल (जैसे 3000)</b> लिखें या नीचे दिए विकल्प चुनें:</div>
+  </div>
+  <div class="chat-quick">
+    <button type="button" onclick="quickAsk('3000 bill ke liye kitna kW?')">₹3,000 बिल</button>
+    <button type="button" onclick="quickAsk('3 kW ki cost aur subsidy?')">3 kW रेट</button>
+    <button type="button" onclick="quickAsk('50 kW commercial cost?')">50 kW साइट</button>
+    <button type="button" onclick="quickAsk('Office address aur contact?')">पता / संपर्क</button>
+  </div>
+  <div class="chat-foot">
+    <input type="text" id="chatInput" placeholder="यहाँ अपना सवाल या बिल लिखें..." onkeypress="if(event.key==='Enter') sendChat()">
+    <button type="button" onclick="sendChat()">भेजें</button>
+  </div>
+</div>
+
+<script>
+let sysMode = 'ongrid';
+const WA_NUM = '917470912798';
+
+function inr(n){ return '₹' + Math.round(n).toLocaleString('en-IN'); }
+
+function ratePerKw(kw){
+  if(kw <= 1) return 75000;
+  if(kw <= 2) return 70000;
+  if(kw <= 3) return 66667; // 3 kW = ₹2,00,000
+  if(kw <= 5) return 63000;
+  if(kw <= 10) return 60000;
+  if(kw <= 25) return 57000;
+  return 55000; // up to 50 kW
+}
+
+function setMode(m){
+  sysMode = m;
+  document.getElementById('tabOnGrid').classList.toggle('active', m === 'ongrid');
+  document.getElementById('tabHybrid').classList.toggle('active', m === 'hybrid');
+  updateCalc();
+}
+
+function selectKw(k){
+  document.getElementById('rngKw').value = k;
+  document.getElementById('inpKw').value = k;
+  updateCalc();
+}
+
+function fromKw(val){
+  let k = Math.max(1, Math.min(50, Number(val) || 1));
+  document.getElementById('rngKw').value = k;
+  document.getElementById('inpKw').value = k;
+  updateCalc();
+}
+
+function fromBill(val){
+  let b = Number(val) || 0;
+  let k = Math.max(1, Math.min(50, Math.round(b / 960)));
+  document.getElementById('rngKw').value = k;
+  document.getElementById('inpKw').value = k;
+  updateCalc();
+}
+
+function updateCalc(){
+  let kw = Number(document.getElementById('inpKw').value) || 3;
+  document.getElementById('lblKw').innerText = kw + ' kW';
+
+  document.querySelectorAll('.kw-pill').forEach(btn => {
+    btn.classList.toggle('active', btn.innerText === kw + ' kW');
+  });
+
+  let gross = (kw === 3) ? 200000 : kw * ratePerKw(kw);
+  if(sysMode === 'hybrid') gross += kw * 22000;
+
+  let sub = 0;
+  if(sysMode === 'ongrid'){
+    if(kw === 1) sub = 30000;
+    else if(kw === 2) sub = 60000;
+    else sub = 78000; // Max subsidy cap ₹78,000 up to 50 kW
+  }
+
+  let net = gross - sub;
+  let units = kw * 120;
+  let save = units * 8 * 12;
+  let payback = (net / save).toFixed(1);
+
+  document.getElementById('outGross').innerText = inr(gross);
+  document.getElementById('outSub').innerText = '- ' + inr(sub);
+  document.getElementById('outNet').innerText = inr(net);
+  document.getElementById('outUnits').innerText = '~' + units + ' यूनिट';
+  document.getElementById('outSave').innerText = inr(save) + ' / वर्ष';
+  document.getElementById('outPayback').innerText = '~' + payback + ' साल';
+  document.getElementById('outArea').innerText = '~' + (kw * 100) + ' वर्ग फ़ुट';
+
+  let typeLabel = sysMode === 'ongrid' ? 'On-Grid' : 'Hybrid';
+  let msg = `Hello Swastik Solar! Mujhe ${kw} kW (${typeLabel}) Solar System ki jaankari chahiye. Estimated Net Cost: ${inr(net)}.`;
+  document.getElementById('calcWaBtn').href = `https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}`;
+}
+
+function toggleChat(){
+  let box = document.getElementById('chatBox');
+  box.style.display = (box.style.display === 'flex') ? 'none' : 'flex';
+}
+
+function quickAsk(text){
+  document.getElementById('chatInput').value = text;
+  sendChat();
+}
+
+function sendChat(){
+  let inp = document.getElementById('chatInput');
+  let q = inp.value.trim();
+  if(!q) return;
+  let body = document.getElementById('chatBody');
+  body.innerHTML += `<div class="msg-user">${q}</div>`;
+  inp.value = '';
+
+  let reply = '';
+  let numMatch = q.match(/\d+/);
+  let low = q.toLowerCase();
+
+  if(low.includes('address') || low.includes('पता') || low.includes('संपर्क') || low.includes('contact')){
+    reply = 'हमारा ऑफिस <b>Gopalganj, Sagar (MP)</b> में है। सीधे बात करने के लिए <b>7470912798</b> पर कॉल या WhatsApp करें।';
+  } else if(low.includes('50')){
+    selectKw(50);
+    reply = '<b>50 kW साइट</b> की अनुमानित कुल लागत <b>₹27,50,000</b> है। अधिकतम सब्सिडी ₹78,000 घटने के बाद शुद्ध लागत <b>₹26,72,000</b> होगी। (कैलकुलेटर अपडेट कर दिया गया है)';
+  } else if(low.includes('3 kw') || low.includes('3kw') || low.includes('रेट')){
+    selectKw(3);
+    reply = '<b>3 kW On-Grid</b> सिस्टम की कुल लागत <b>₹2,00,000</b> है, जिस पर <b>₹78,000</b> की सब्सिडी मिलती है — यानी आपकी शुद्ध लागत केवल <b>₹1,22,000</b> पड़ेगी।';
+  } else if(numMatch && Number(numMatch[0]) >= 500){
+    let bill = Number(numMatch[0]);
+    fromBill(bill);
+    let kw = document.getElementById('inpKw').value;
+    let net = document.getElementById('outNet').innerText;
+    reply = `₹${bill} के मासिक बिल के लिए <b>${kw} kW</b> का सोलर सिस्टम सही रहेगा। सब्सिडी के बाद इसकी अनुमानित शुद्ध लागत <b>${net}</b> होगी।`;
+  } else {
+    reply = `पूरी जानकारी और साइट विज़िट के लिए <a href="https://wa.me/${WA_NUM}?text=${encodeURIComponent('Swastik Solar Enquiry: ' + q)}" target="_blank" style="color:#0b6b3b;font-weight:800;text-decoration:underline">यहाँ क्लिक करके WhatsApp पर भेजें</a> या 7470912798 पर कॉल करें।`;
+  }
+
+  setTimeout(() => {
+    body.innerHTML += `<div class="msg-bot">${reply}</div>`;
+    body.scrollTop = body.scrollHeight;
+  }, 250);
+}
+
+updateCalc();
+</script>
 </body>
 </html>
